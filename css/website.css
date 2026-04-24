@@ -1,0 +1,159 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header {
+    background-image: url(../HA-IMAGE/background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+}
+.head {
+    display: flex;
+    width: 100%;
+    padding: 20px;
+}
+.log{
+    width: 50%;
+    color: white;
+}
+.content{
+    width: 50%;
+    color: white;
+}
+.content ul{
+    display: flex;
+    justify-content: space-around;
+  list-style-type: none;
+}
+.content ul li button{
+    padding: 5px;
+    background-color:black;
+    border: none;
+    border-radius: 6px;
+}
+h1{
+    color: white;
+    text-align: center;
+    margin-top:250px ;
+}
+.add{
+    background-image: url(../HA-IMAGE/OIP.jpg);
+    background-repeat: no-repeat;
+    background-size: cover; 
+    padding: 30px;
+    display: flex;
+    font-size: 20px;
+    text-align: center;
+    justify-content: space-around;
+
+}
+.address{
+    color:black;
+    background-color: white;
+    padding: 20px;
+    
+}
+.num{
+    background-color: white;
+    color:black;
+    padding: 20px;
+}
+.mail{
+   background-color:white;
+   font-size: large;
+   padding: 20px;
+}
+.info h4{
+    color: blue;
+    font-size: larger;
+    margin-bottom: 20px;
+}
+.infs{
+    width: 100%;
+    display: flex;
+}
+.info{
+    width: 50%;
+    padding: 30px;
+}
+.map{
+    width: 50%;
+    margin: 90px;
+}
+.info input,textarea{
+    width: 100%;
+    padding: 7px;
+    margin-bottom: 10px;
+}
+.info button{
+    width: 100%;
+    padding: 10px;
+    background-color: white;
+}
+.info a{
+    color: black;
+    text-decoration: none;
+}
+footer{
+    background-color: rgb(5, 5, 90);    
+}
+.foot{
+    
+    height: 400px;
+    display: flex;
+    padding:50px ;
+    gap: 100px;
+}
+.copy{
+    padding: 10px;
+}
+.concep{
+    padding: 40px;
+    color: white;
+    font-size: xx-large;
+    display: flex;
+}
+.coe{
+    text-align: center;
+    padding: 100px;
+    font-size:xx-large;
+    color: darkgrey;
+}
+.foot h5{
+    padding: 30px;
+    font-size: larger;
+    color: white; 
+    justify-content: space-between;
+    text-align: center;
+}
+.cpu h3{
+    color: white; 
+    padding: 40px;
+}
+.cpu h3 span{
+    color: aqua;
+}
+.cpu p{
+    color: white;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+.foot ul li{
+    padding-left: 35px;
+    color: white;
+}
+.content a{
+    color: white;
+    text-decoration: none;
+}
+.icon p {
+    background-color: aqua;
+    padding: 4px;
+}
+.icon{
+    display: flex;
+    gap: 3%;
+}

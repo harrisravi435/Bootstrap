@@ -1,0 +1,416 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    background-image: url(../HA-IMAGE/527900.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 800px;
+}
+.ner h1{
+    color: white;
+    font:150px;
+    margin-left: 250px;
+}
+.ner h1 span{
+    color: darkcyan;
+}
+.desig{
+    display: flex;
+    gap: 500px;
+    padding-top: 30px;
+}
+.cont ul li a{
+    color: white;
+    text-decoration: none;
+}
+.cont ul{
+    display:flex;
+    gap: 40px;
+}
+.con{
+    display: flex;
+    gap:50px;
+    padding:180px;
+}
+.icon{
+    border: 2px solid indigo;
+    color: gray;
+    border-radius: 7px;
+    text-align: center;
+    font:30px auto;
+}
+.icon i{
+    padding-bottom: 50px;
+}
+.par ul li{
+ color: aqua;
+ font:40px auto; 
+}
+.par h2{
+    color:black;
+    font: 50px auto;
+}
+.tit{
+  font-size: large;
+}
+.par p{
+    color:gray;
+}
+.par button{
+    padding: 13px;
+    background-color: green;
+}
+.par button a{
+    text-decoration: none;
+    color: white;
+}
+.icon i:hover{
+    color: aqua;
+}
+img{
+    width: 150px;
+}
+.us{
+    background-image: url(../HA-IMAGE/527900.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    height:  1000px;
+}
+.us{
+    display: flex;
+    gap: 90px;
+    padding: 180px;
+}
+.us img{
+    width: 280px;
+    height: 380px;
+}
+.ab ul li{
+    font: 50px auto;
+    color: yellowgreen;
+}
+.ab p{
+    color:darkgrey;
+}
+.ab input{
+    width: 600px;
+ 
+}
+.ser{
+    background-image:url(../HA-IMAGE/250507.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 1000px;
+}
+.ser ul li{
+    text-align: center;
+    color:chartreuse;
+    font-size: larger;
+    padding-top: 20px;
+}
+.ser h2{
+    text-align: center;
+}
+.des{
+    display: grid;
+    gap: 130px;
+}
+.shad{  
+    display: flex;
+    gap: 130px;
+}
+.graph{
+    background-color:white;
+    width:350px;
+    margin-left: 50px;
+    padding: 30px;
+}
+.web{
+    background-color:white;
+    width:350px;
+    margin-left: 50px;
+    padding: 30px;
+}
+.Ui{
+    background-color:white;
+    width:350px;
+    margin-left: 50px;
+    padding: 30px;   
+}
+.bussi{
+    display: flex;
+    gap: 130px;
+}
+.Html{
+    background-color:white;
+    width:350px;
+    margin-left: 50px;
+    padding: 30px;
+}
+.analy{
+    background-color:white;
+    width:350px;
+    margin-left: 50px;
+    padding: 30px;   
+}
+.seo{
+    background-color:white;
+    width:350px;
+    margin-left: 50px;
+    padding: 30px;
+}
+.graph:hover{
+ background-color: dodgerblue;
+ color: darkred;
+}
+.web:hover{
+    background-color: dodgerblue;
+    color: darkred;
+}
+.Ui:hover{
+    background-color: dodgerblue;
+    color: darkred;
+}
+.Html:hover{
+    background-color: dodgerblue;
+    color: darkred;
+}
+.analy:hover{
+    background-color: dodgerblue;
+    color: darkred;
+}
+.seo:hover{
+    background-color: dodgerblue;
+    color: darkred;
+}
+.imas{
+    background-color: cyan;
+    display: flex;
+    gap:50px;
+    padding: 40px;
+}
+.imas img{
+    width: 450px;
+    height: 600px;
+}
+.LATEST ul li{
+    color:chartreuse;
+    font-size: larger;
+    padding-top: 20px;
+}
+.sc ul li{
+    color: black;
+    font: 30px auto;
+}
+.sc p{
+    color: grey;
+}
+.vv ul li{
+    color: black;
+    font: 30px auto;
+}
+.vv p{
+    color: grey;
+}
+.fre ul li{
+    color: black;
+    font: 30px auto;
+}
+.fre{
+    color: grey;
+}
+.serv{
+    background-image: url(../HA-IMAGE/250507.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.serv h6{
+    text-align: center;
+    color:chartreuse;
+    font:60px auto;
+    padding-top: 20px;
+}
+.serv h2{
+    text-align: center;
+}
+.ic{
+    display: flex;
+    gap: 240px;
+    padding: 140px;
+}
+.bas{
+    border: 2px solid crimson;
+    padding:20px ;
+    background-color: azure;
+}
+.bas:hover{
+    background-color: darkmagenta;
+    color: aquamarine;
+}
+.bas h4{
+    color: greenyellow;
+}
+.bas h4 span{
+    color:black;
+}
+.bas ul li{
+    padding: 5px;
+}
+.bas button a{
+    text-decoration: none;
+    color: black;
+    padding: 20px;
+    border-radius: 5px;
+}
+.bas button{
+    padding: 13px;
+    border-radius: 12px;
+}
+.stand{
+    border: 2px solid crimson;
+    padding:20px ;
+    background-color: azure;
+}
+.stand:hover{
+    background-color: darkmagenta;
+    color: aquamarine;
+}
+.stand h4{
+    color: greenyellow;
+}
+.stand h4 span{
+    color:black;
+}
+.stand ul li{
+    padding: 5px;
+}
+.stand button a{
+    text-decoration: none;
+    color: black;
+    padding: 20px;
+    border-radius: 5px;
+}
+.stand button{
+    padding: 13px;
+    background-color: greenyellow;
+    border-radius: 12px;
+}
+.ium{
+    border: 2px solid crimson;
+    padding: 30px;
+    background-color: azure;
+}
+.ium:hover{
+    background-color: darkmagenta;
+    color:aquamarine;
+}
+.ium h4{
+    color: greenyellow;   
+}
+.ium h4 span{
+    color: black;
+}
+.ium ul li{
+    padding: 5px;
+}
+.ium button a {
+   text-decoration: none;
+    color: black;
+    padding: 20px;
+    border-radius: 5px;   
+}
+.ium button{
+    padding: 13px;
+    border-radius: 12px;
+}
+.test{
+    background-color:aquamarine;
+    height: 500px;
+}
+.test h6{
+    text-align: center;
+    color:green;
+    font:40px auto;
+    padding-top: 20px;
+}
+.test h2{
+    text-align: center;
+    font:60px auto;
+}
+.PERSON{
+    display: flex;
+    gap: 50px;
+    padding-left: 100px;
+    padding-top: 90px;
+}
+.phot img{
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+     width: 290px;
+}
+.photo img{
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    width: 290px;
+}
+.cir{
+    text-align: center;
+}
+.fot{
+    display: flex;
+    gap: 120px;
+    margin: 120px;
+}
+.ico i{
+    font-size:xx-large;
+}
+.io i{
+    font-size: xx-large;
+}
+.in i{
+    font-size: xx-large;
+}
+.de{
+    font-size: xx-large;
+}
+.fot h3{
+    color: lime;
+}
+.har{
+    display: flex;
+    gap:20px
+}
+.ris{
+    display: flex;
+    gap: 20px;
+}
+.smas{
+    display: flex;
+    gap: 20px;
+}
+.detroit{
+    display: flex;
+    gap: 20px;
+}
+.har:hover{
+    background-color:aqua;
+}
+.ris:hover{
+    background-color:aqua;
+}
+.smas:hover{
+    background-color: aqua;
+  
+}
+.detroit:hover{
+    background-color:aqua;
+}
+.fot h4 a{
+    text-decoration: none;
+    color: black;
+}
